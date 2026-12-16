@@ -1,0 +1,291 @@
+{
+  "longitude": 74.31163839999999,
+  "input_id": "1cf9e806-bb23-4db6-afc1-4d195380756b",
+  "link": "https://www.google.com/maps/place/Barrister+%26+Solicitors+Law+Firm/data=!4m7!3m6!1s0x39191d9227baa9cf:0x1ff3f1a6cf8c5116!8m2!3d31.5634027!4d74.3116384!16s%2Fg%2F11mry5jxl0!19sChIJz6m6J5IdGTkRFlGMz6bx8x8?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "2302449533265400086",
+  "title": "Barrister & Solicitors Law Firm",
+  "categories": [
+    "Legal services"
+  ],
+  "category": "Legal services",
+  "address": "Green heights, Mozang Rd, opposite AG office, Mozang Chungi, Lahore, 05404, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "8 AM–4 AM"
+    ],
+    "Monday": [
+      "8 AM–5 PM"
+    ],
+    "Saturday": [
+      "Closed"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "8 AM–4:30 PM"
+    ],
+    "Tuesday": [
+      "8 AM–5 PM"
+    ],
+    "Wednesday": [
+      "8 AM–5 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 332 4882480",
+  "plus_code": "H876+9M Lahore, Pakistan",
+  "review_count": 14,
+  "review_rating": 4.7,
+  "reviews_per_rating": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 13
+  },
+  "latitude": 31.563402699999997,
+  "longtitude": 74.31163839999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZP0mMpW9Pn3aBA6guGf6LU3cUHBLxg1Nx7yVFTCyZcHQchN1IEE1wqvp7jRZrRMg3Rt_DKx-Zsw3fdns2jQj3fHuuj0tSbUiQnYCpn6p0ozb5LeLPBbvn36xUMRsHA23ZnPkngssqxm10=w408-h306-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39191d9227baa9cf:0x1ff3f1a6cf8c5116",
+  "street_view_url": "",
+  "place_id": "ChIJz6m6J5IdGTkRFlGMz6bx8x8",
+  "images": [
+    {
+      "title": "All",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rn8jiIvObGeZq4PjGmerMqlpQ5WLbPo8L1Tbwv-aGudqyjY_nvPxVUzd8h1FJAMHQjoz0u1MJP4A3Uoui7SBpn7Ldl_K59ULMvhLx8qCFcrRUzmJSKs32Cz8s1a584mOe1bL_pFgUIGozj=w397-h298-k-no"
+    },
+    {
+      "title": "By owner",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SSpdxqzLD94UZTC6nyDC7a7ZUaZwB-lp2RtCANy0fJz2ZIXQPuTC9RYWmSz5csuK9AxmX1-6KBE2trZSuV02nNE9AGa5isxkZrEtgNmX7rQydE551d4oarhdXmVOQ-fm8dqcLXTy9DPEad=w397-h298-k-no"
+    }
+  ],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "101016743294285316550",
+    "name": "Barrister & Solicitors Law Firm (Owner)",
+    "link": "https://www.google.com/maps/contrib/101016743294285316550"
+  },
+  "complete_address": {
+    "borough": "Mozang Chungi",
+    "street": "Green heights, Mozang Rd, opposite AG office",
+    "city": "Lahore",
+    "postal_code": "05404",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "service_options",
+      "name": "Service options",
+      "options": [
+        {
+          "name": "Onsite services",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "parking",
+      "name": "Parking",
+      "options": [
+        {
+          "name": "Free parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Shopsly",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJggyXxr2C2m6czV2AuJDPyjT3mCUJzIaUtImNIbqhXpNIHHA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Really impressed with their service. They got my work done quickly kept me updated and their fees were very fair. Very professional and easy to deal with. Will definitely be using them again if needed.",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psSWJGRmhheTFQWkUwM1dqVndWVXB2TVhSTVQzYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113135409105174313523/reviews?hl=en-US",
+      "posted_at_unix_micros": 1787247108647062,
+      "updated_at_unix_micros": 1787247108647062,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Really impressed with their service. They got my work done quickly kept me updated and their fees were very fair. Very professional and easy to deal with. Will definitely be using them again if needed.",
+      "text_translated": "",
+      "published_at": "2026-08-20T17:31:48.647062Z"
+    },
+    {
+      "Name": "Storzy Store",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjV_xYPipzFw17DHsqIMkndrihY9iWt_OAJd2UlxBODQuIPSGKs=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Outstanding service! They handled my case with complete professionalism and at a very reasonable cost. Highly skilled, reliable, and a great experience overall.",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sSlFsbHRVMlZyWlZaSmIxbzBZM1ZrWDJSNGNIYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/110605016910998765512/reviews?hl=en-US",
+      "posted_at_unix_micros": 1787246729518586,
+      "updated_at_unix_micros": 1787246729518586,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Outstanding service! They handled my case with complete professionalism and at a very reasonable cost. Highly skilled, reliable, and a great experience overall.",
+      "text_translated": "",
+      "published_at": "2026-08-20T17:25:29.518586Z"
+    },
+    {
+      "Name": "umar azam",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLbgbiiJeNMhnrYnfm0PfXMKfBER2N2injVucTV0HlWSurpgA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Excellent legal service they handled my civil case very well Thanks team",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2paQlIzUm5RV2s0VVhWM1MxVktUVEZFUWpBM09FRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114172067154655952626/reviews?hl=en-US",
+      "posted_at_unix_micros": 1787246685664465,
+      "updated_at_unix_micros": 1787246685664465,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Excellent legal service they handled my civil case very well Thanks team",
+      "text_translated": "",
+      "published_at": "2026-08-20T17:24:45.664465Z"
+    },
+    {
+      "Name": "Bilal Ahmed",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLKXcb6xkuCgJeAGCJdA0rNotBhKkks0_V1p0A5EHkttRi4Vw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "One of the best law firm in Lahore",
+      "Images": null,
+      "When": "10 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twcmRHWlVUMjE2VjA1Q1pFODNaM05NVUhrMFVsRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/100094385396191960523/reviews?hl=en-US",
+      "posted_at_unix_micros": 1769511640206285,
+      "updated_at_unix_micros": 1769511640206285,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "One of the best law firm in Lahore",
+      "text_translated": "",
+      "reply_text_original": "Thanks for feedback Sir ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1769543231000000,
+      "reply_updated_at_unix_micros": 1769543231000000,
+      "published_at": "2026-01-27T11:00:40.206285Z"
+    },
+    {
+      "Name": "Timeless Tribe",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVi3WLKoc_MuAfJmdv9v_VadZFAdcVhMcW-eJEE7X7HHSFQ0AC0gg=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "These are very helpful",
+      "Images": null,
+      "When": "10 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GWUxYQkZha1I2Y1UxQlprRnlSelJuVTBjMU1tYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/100574359285159348185/reviews?hl=en-US",
+      "posted_at_unix_micros": 1769062575892914,
+      "updated_at_unix_micros": 1769062575892914,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "These are very helpful",
+      "text_translated": "",
+      "reply_text_original": "Thanks you Sir",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1769543254000000,
+      "reply_updated_at_unix_micros": 1769543254000000,
+      "published_at": "2026-01-22T06:16:15.892914Z"
+    },
+    {
+      "Name": "Awais Ali",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXrRDOcNM-1fMYn60B35bm4oMznpUZJWXerkCIOCeqra5cB_g-G=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Good",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25waWRsOHRhWFp1V1d4NVgxSTVVSEJGTmtOellYYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107089148342733840023/reviews?hl=en-US",
+      "posted_at_unix_micros": 1764771939093895,
+      "updated_at_unix_micros": 1764771980297592,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Good",
+      "text_translated": "",
+      "reply_text_original": "Thanks Boss need your support and advices ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1769543353000000,
+      "reply_updated_at_unix_micros": 1769543353000000,
+      "published_at": "2025-12-03T14:25:39.093895Z"
+    },
+    {
+      "Name": "Ali Raza",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIyNusSW0ME5PPSp4GhFqh3j15AW27CxrqX32fxenoTnfFciA=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "",
+      "Images": null,
+      "When": "10 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SdlZtaDNibnBhUmtWSE1IYzFkbkp0T0ZCMFlVRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/109700210096260301963/reviews?hl=en-US",
+      "posted_at_unix_micros": 1769694447058662,
+      "updated_at_unix_micros": 1769694447058662,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2026-01-29T13:47:27.058662Z"
+    },
+    {
+      "Name": "MR NOUMAN",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUarfJp-qUxhA2l9mKxNeDIdfUFn0sVc-Ve6t7VtTZIUSQ0zq2cPQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "11 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KaFlWSjFibGh6TWxwU1JqVlNhMEZSWVdGWmFuYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107338520239862016608/reviews?hl=en-US",
+      "posted_at_unix_micros": 1765880234980079,
+      "updated_at_unix_micros": 1765880234980079,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "reply_text_original": "Really appreciated on your feedback will do more facility for our clients ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1769543319000000,
+      "reply_updated_at_unix_micros": 1769543319000000,
+      "published_at": "2025-12-16T10:17:14.980079Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
